@@ -1,11 +1,11 @@
-"""TARIS - Calculadora de Percentual de Remoção · Versão 1.7"""
+"""TARIS - Calculadora de Percentual de Remoção · Versão 1.7.1"""
 import csv
 import math
 import os
 import sys
 from datetime import datetime
 
-VERSAO = "1.7"
+VERSAO = "1.7.1"
 LARGURA = 90  # largura única de todas as molduras (cabe no cmd padrão)
 
 VERDE, AMARELO, VERMELHO, CIANO = "92", "93", "91", "96"
