@@ -37,5 +37,5 @@ Nota sobre os elementos visuais: Os ícones e elementos gráficos utilizados no 
 ## 🖼️ Capturas de Tela do programa em funcionamento
 
 <div>
-<img src="assets/Taris - Tela Inicial.png" width="300">
+<img src="assets/Taris - Tela Inicial.png" width="600">
 </div>
