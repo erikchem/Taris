@@ -68,7 +68,7 @@ def ler_numero_valido(mensagem, cancelavel = False):
 
 def confirmar(pergunta):
     while True:
-        resposta = input(f" {pergunta} (S/N): ").strip().upper()
+        resposta = input(f"  {pergunta} (S/N): ").strip().upper()
         if resposta in ("S", "N"):
             return resposta == "S"
         erro(" Responda com S ou N.")
@@ -233,7 +233,7 @@ def ler_final(a, b):
             continue
         cx = concentracao(area, a, b)
         if cx < 0:
-            aviso(f"Área abaixo do intercepto (Cx calculada = {cx:.4f} mg/L).")
+            aviso(f" Área abaixo do intercepto (Cx calculada = {cx:.4f} mg/L).")
             if confirmar("Registrar Cx = 0? (N para digitar novamente)"):
                 return 0.0, True
             continue
@@ -449,7 +449,7 @@ def novo_ensaio(a, b, numero, anteriores=None):
         par = ler_parametros()
 
     ci = ler_inicial(a, b)
-    print(cor(f" Ci = {ci:.4f} mg/L", VERDE))
+    print(cor(f"  Ci = {ci:.4f} mg/L", VERDE))
 
     pontos = []
     while True:
@@ -768,7 +768,7 @@ def construir_curva():
             coletar_padroes(pontos)
             coletar = False
         if len(pontos) < 3:
-            aviso(f"Há {len(pontos)} padrão(ões); são necessários pelo menos 3.")
+            aviso(f" Há {len(pontos)} padrão(ões); são necessários pelo menos 3.")
             if not confirmar("  Continuar adicionando padrões?"):
                 return None
             coletar = True
