@@ -34,7 +34,7 @@ Onde:
 
 Nota sobre os elementos visuais: Os ícones e elementos gráficos utilizados no projeto Taris foram gerados com o auxílio de ferramentas de inteligência artificial (ChatGPT - ImageGen).
 
-## 🖼️ Capturas de Tela do programa em funcionamento
+## 🖼️ Capturas de tela do programa em funcionamento
 
 <div align="center">
 <img src="assets/Taris - Tela Inicial.png" width="600">
